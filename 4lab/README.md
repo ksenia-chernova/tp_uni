@@ -1,0 +1,1 @@
+нужно скачать папку Passwords из https://github.com/danielmiessler/SecLists и сохранить её в той же директории, что и .py файлы
